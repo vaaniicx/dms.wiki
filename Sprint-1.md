@@ -1,5 +1,9 @@
 # Sprint 1: Project Setup, REST API, DAL (with Mapping)
 ## TODO
-* Unit Tests
-* Use M2 In-Memory Database in Unit Tests
-* Use Mapstruct Mappers in Rest and DB Layer
+* Add ControllerAdvice for Handling NotFoundExceptions globally (Vani)
+* Optional: Rewrite Assertions in Integration Tests with assertThat() (Vani)
+* Extend Documentation (Alex)
+* Add logging for requests (+ content and responses) (Alex)
+
+## BEFORE SUBMITTING SPRINT
+* Read Documentation, verify if everything is there (Alex, Ron, Vani)
